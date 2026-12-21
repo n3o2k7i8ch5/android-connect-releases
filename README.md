@@ -1,0 +1,29 @@
+# AndroidConnect
+
+AndroidConnect shows your Android phone in Finder like a drive, over USB. It lives in the macOS menu bar.
+
+Website: https://androidconnect.web.app
+
+## Requirements
+
+- macOS 14 or later
+- adb: `brew install android-platform-tools`
+- USB debugging enabled on the phone
+
+## Install
+
+Download the DMG from [Releases](../../releases), open it and drag AndroidConnect to Applications.
+
+## Pricing
+
+7-day free trial, then Annual 14.99 USD/year or Lifetime 29.99 USD. A license key works on up to 3 Macs.
+
+## Bugs
+
+Open an issue in this repository.
+
+## License
+
+Proprietary. The source code is not public.
+
+The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
