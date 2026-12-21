@@ -10,6 +10,8 @@ Website: https://androidconnect.web.app
 - adb: `brew install android-platform-tools`
 - USB debugging enabled on the phone
 
+The interface is in English and Polish.
+
 ## Install
 
 Download the DMG from [Releases](../../releases), open it and drag AndroidConnect to Applications.
@@ -20,7 +22,12 @@ Download the DMG from [Releases](../../releases), open it and drag AndroidConnec
 
 ## Bugs
 
-Open an issue in this repository.
+Open an issue in this repository and include:
+
+- macOS version
+- phone model and Android version
+- AndroidConnect version
+- the log file `~/Library/Logs/AndroidConnect.log`
 
 ## License
 
