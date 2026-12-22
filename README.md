@@ -7,8 +7,9 @@ Website: https://androidconnect.web.app
 ## Requirements
 
 - macOS 14 or later
-- adb: `brew install android-platform-tools`
-- USB debugging enabled on the phone
+- an Android phone with File transfer over USB, and a cable that carries data
+
+Nothing to install on the phone. After connecting the cable, unlock the phone and choose File transfer.
 
 The interface is in English and Polish.
 
@@ -27,10 +28,12 @@ Open an issue in this repository and include:
 - macOS version
 - phone model and Android version
 - AndroidConnect version
-- the log file `~/Library/Logs/AndroidConnect.log`
+- the log file `~/Library/Logs/AndroidConnect.log` (it holds no file names)
 
 ## License
 
 Proprietary. The source code is not public.
+
+AndroidConnect includes adb from the Android Open Source Project, linked with libusb (LGPL 2.1). Its unmodified sources are attached to every release, and the build script and all licenses are in the app: Settings → Open Source Licenses.
 
 The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
