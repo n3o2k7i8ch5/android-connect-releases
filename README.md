@@ -1,6 +1,6 @@
 # AndroidConnect
 
-AndroidConnect shows your Android phone in Finder like a drive, over USB. It lives in the macOS menu bar.
+AndroidConnect shows your Android phone in Finder like a drive, over a USB cable or Wi-Fi. It also imports new photos and videos in one click. It lives in the macOS menu bar.
 
 Website: https://androidconnect.web.app
 
@@ -8,8 +8,9 @@ Website: https://androidconnect.web.app
 
 - macOS 14 or later
 - an Android phone with File transfer over USB, and a cable that carries data
+- for Wi-Fi: Android 11 or later with Wireless debugging turned on, on the same network as the Mac
 
-Nothing to install on the phone. After connecting the cable, unlock the phone and choose File transfer.
+Nothing to install on the phone. After connecting the cable, unlock the phone and choose File transfer. To use Wi-Fi, pair the phone once in Settings with a QR code.
 
 The interface is in English and Polish.
 
